@@ -1,0 +1,58 @@
+[2026-03-25 05:59:52] New user registered: Soumya (srrout@gmail.com)
+[2026-03-25 06:00:09] Login attempt: srrout@gmail.com
+[2026-03-25 06:00:09] Users data: Array
+(
+    [0] => Array
+        (
+            [username] => Soumya
+            [email] => srrout@gmail.com
+            [password] => $2y$10$kcdUc65DpcDxSQjnzDAB2Os/1yyRsrIvHFbIoa12kVzlSHffdu73C
+            [created_at] => 2026-03-25 05:59:52
+        )
+
+)
+
+[2026-03-25 06:00:09] Successful login: srrout@gmail.com
+[2026-03-25 06:00:51] Order placed: SPORT1774418451558 by srrout@gmail.com - Total: ₹2200
+[2026-03-25 06:01:12] Admin logged in: admin
+[2026-03-25 06:01:36] Order status updated: SPORT1774418451558 to completed
+[2026-03-25 06:02:19] User logged out: srrout@gmail.com
+[2026-04-08 13:59:49] Failed admin login attempt: Soumya
+[2026-04-08 14:00:52] New user registered: Soumya (srrout78@gmail.com)
+[2026-04-09 05:02:32] New user registered: Arman (arman@gmail.com)
+[2026-04-09 05:06:41] User logged in: arman@gmail.com
+[2026-04-09 05:22:57] Login attempt: arman@gmail.com
+[2026-04-09 05:22:57] Users data: Array
+(
+    [0] => Array
+        (
+            [username] => Soumya
+            [email] => srrout@gmail.com
+            [password] => $2y$10$kcdUc65DpcDxSQjnzDAB2Os/1yyRsrIvHFbIoa12kVzlSHffdu73C
+            [created_at] => 2026-03-25 05:59:52
+        )
+
+    [1] => Array
+        (
+            [username] => Soumya
+            [email] => srrout78@gmail.com
+            [password] => $2y$10$Mw0mkdr0XMpOZKCdXsyGhueTD5tI71codbH4VytUp.4gimvHEnbjK
+            [created_at] => 2026-04-08 14:00:52
+        )
+
+    [2] => Array
+        (
+            [username] => Arman
+            [email] => arman@gmail.com
+            [password] => $2y$10$ky4xT/WSi0MT8muovTpnB.o3RtGsQho.kJBA/M8VMT5KaMdBdMJ42
+            [created_at] => 2026-04-09 05:02:32
+        )
+
+)
+
+[2026-04-09 05:22:57] Successful login: arman@gmail.com
+[2026-04-09 05:23:42] Order placed: SPORT1775712222973 by arman@gmail.com - Total: ₹4500
+[2026-04-09 05:24:09] Admin logged in: admin
+[2026-04-09 05:24:25] Order status updated: SPORT1775712222973 to completed
+[2026-04-09 05:24:40] Order deleted: SPORT1774418451558
+[2026-04-09 05:26:19] User logged out: arman@gmail.com
